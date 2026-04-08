@@ -1,0 +1,13 @@
+body {
+  background-color: hsl(0, 0%, 98%);
+}
+.blog-post {
+  background-color: aqua;
+
+  &:hover {
+    background-color: hsl(180, 100%, 10%);
+  }
+}
+.blog-link {
+  text-decoration: none;
+}
